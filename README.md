@@ -55,10 +55,22 @@ QuickShelf 是一款简洁、原生的 macOS 菜单栏工具。按下 `⌥V` 即
 
 1. 从 [GitHub Releases](https://github.com/learnMoresss/QuickShelf/releases/latest) 下载最新的 `QuickShelf-*.dmg`。
 2. 打开 DMG，将 QuickShelf 拖入“应用程序”。
-3. 从 `/Applications/QuickShelf.app` 启动。
-4. 按首次启动页面完成下面两项设置。
+3. 按照下方“首次打开”说明允许 macOS 打开 QuickShelf。
+4. 按应用内的首次启动页面完成权限设置。
 
-> QuickShelf 当前提供本地签名、未公证的社区构建。首次打开如被 macOS 拦截，请在 Finder 中右击 QuickShelf 并选择“打开”；仍被阻止时，前往“系统设置 → 隐私与安全性”选择“仍要打开”。
+### 首次打开：macOS 提示“Apple 无法验证”
+
+> [!IMPORTANT]
+> QuickShelf 当前发布的是本地签名、**未经 Apple 公证**的社区构建。Apple 公证需要加入付费的 Apple Developer Program，项目目前无法提供公证版本。因此，从 GitHub 下载后首次启动时，macOS 会显示“Apple 无法验证 QuickShelf 是否包含恶意软件”的提示。这不代表应用已经损坏，但请务必只从本仓库的 [Releases](https://github.com/learnMoresss/QuickShelf/releases/latest) 页面下载。
+
+请按以下步骤允许打开：
+
+1. 在“应用程序”文件夹中双击 QuickShelf，出现拦截提示后点“完成”。
+2. 打开“系统设置 → 隐私与安全性”。
+3. 向下滚动到“安全性”，找到关于 QuickShelf 被阻止的提示，点击“仍要打开”。
+4. 使用密码或 Touch ID 确认，再次点击“打开”。以后启动同一版本通常不会再次询问。
+
+也可以先在 Finder 的“应用程序”文件夹中按住 `Control` 点击 QuickShelf，选择“打开”。如果仍被拦截，请使用上面的“隐私与安全性”方法。更多说明参见 [Apple 官方帮助](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)。
 
 ## 权限说明
 
